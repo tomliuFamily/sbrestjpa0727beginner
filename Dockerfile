@@ -23,4 +23,4 @@ COPY --from=builder /sbrestjpa0727beginner/target/*.jar sbrestjpa0727beginner.ja
 ENTRYPOINT ["java", "-jar", "sbrestjpa0727beginner.jar"]
 
 # 宣告服務使用的 port（Render 預設讀取此值）
-EXPOSE 8888
+EXPOSE 8080
