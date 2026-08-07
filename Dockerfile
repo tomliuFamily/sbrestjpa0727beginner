@@ -20,7 +20,7 @@ WORKDIR /Sbrestjpa0727beginner
 COPY --from=builder /Sbrestjpa0727beginner/target/*.jar Sbrestjpa0727beginner.jar
 
 # 容器啟動時執行 JAR，並明確指定使用 prod Profile
-ENTRYPOINT ["java", "-jar", "employees.jar"]
+ENTRYPOINT ["java", "-jar", "Sbrestjpa0727beginner.jar"]
 
 # 宣告服務使用的 port（Render 預設讀取此值）
 EXPOSE 8888
